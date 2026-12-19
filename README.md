@@ -108,7 +108,7 @@ technical-training-learning-assistant/
 ### Step 1: Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/karishakhedar05-jpg/technical-training-learning-assistant.git
 cd technical-training-learning-assistant
 ```
 
