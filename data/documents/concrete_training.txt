@@ -1,0 +1,25 @@
+
+CONCRETE TECHNOLOGY - TRAINING NOTES
+
+1. Introduction to Concrete
+Concrete is a composite construction material made from cement,
+fine aggregates, coarse aggregates, and water.
+
+2. Water Cement Ratio
+The water cement ratio is the ratio of the weight of water
+to the weight of cement used in a concrete mix.
+A lower water cement ratio generally increases concrete strength,
+provided adequate workability and compaction are maintained.
+
+3. Workability of Concrete
+Workability describes how easily fresh concrete can be mixed,
+transported, placed, and compacted without segregation.
+
+4. Curing of Concrete
+Curing is the process of maintaining adequate moisture and
+temperature in concrete to support cement hydration.
+It helps concrete develop strength and durability.
+
+5. Slump Test
+The slump test is used to determine the consistency and
+workability of fresh concrete.

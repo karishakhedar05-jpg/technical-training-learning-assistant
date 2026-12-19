@@ -1,0 +1,11 @@
+Metric,Value
+Total Questions,15
+Accuracy,100.00%
+Precision,100.00%
+Recall,100.00%
+Specificity,100.00%
+Retrieval Hit Rate,100.00%
+True Positives,10
+True Negatives,5
+False Positives,0
+False Negatives,0

@@ -1,0 +1,42 @@
+# Practice Questions
+Verified questions generated: 5
+
+## Question 1 - Conceptual
+**Topic:** Introduction to Concrete
+What are the main components of concrete?
+
+**Answer:** Concrete is a composite construction material made from cement, fine aggregates, coarse aggregates, and water.
+
+**Source evidence:** "Concrete is a composite construction material made from cement, fine aggregates, coarse aggregates, and water."
+
+## Question 2 - Conceptual
+**Topic:** Water Cement Ratio
+How does a lower water-cement ratio generally affect concrete strength?
+
+**Answer:** A lower water cement ratio generally increases concrete strength, provided adequate workability and compaction are maintained.
+
+**Source evidence:** "The water cement ratio is the ratio of the weight of water to the weight of cement used in a concrete mix. A lower water cement ratio generally increases concrete strength, provided adequate workability and compaction are maintained."
+
+## Question 3 - Conceptual
+**Topic:** Workability of Concrete
+What does workability describe in fresh concrete?
+
+**Answer:** Workability describes how easily fresh concrete can be mixed, transported, placed, and compacted without segregation.
+
+**Source evidence:** "Workability describes how easily fresh concrete can be mixed, transported, placed, and compacted without segregation."
+
+## Question 4 - Conceptual
+**Topic:** Curing of Concrete
+What is the purpose of curing concrete?
+
+**Answer:** Curing is the process of maintaining adequate moisture and temperature in concrete to support cement hydration. It helps concrete develop strength and durability.
+
+**Source evidence:** "Curing is the process of maintaining adequate moisture and temperature in concrete to support cement hydration. It helps concrete develop strength and durability."
+
+## Question 5 - Conceptual
+**Topic:** Slump Test
+What does the slump test determine?
+
+**Answer:** The slump test is used to determine the consistency and workability of fresh concrete.
+
+**Source evidence:** "The slump test is used to determine the consistency and workability of fresh concrete."

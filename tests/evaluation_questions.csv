@@ -1,0 +1,17 @@
+
+question,expected_answerable,expected_chunk
+"What is concrete made of?",True,2
+"What is the water cement ratio?",True,3
+"How does a lower water cement ratio affect strength?",True,3
+"What is workability of concrete?",True,4
+"How is fresh concrete transported and placed?",True,4
+"What is curing?",True,5
+"Why is curing important in concrete?",True,5
+"What does cement hydration require according to the document?",True,5
+"What is the purpose of the slump test?",True,6
+"What does the slump test measure?",True,6
+"What is the cost of cement per bag in India?",False,
+"What is the compressive strength of this concrete?",False,
+"What is the exact curing duration in days?",False,
+"What is the grade of cement used?",False,
+"Which brand of cement is recommended?",False,

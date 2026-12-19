@@ -1,0 +1,49 @@
+question,expected_answerable,predicted_answerable,similarity_score,retrieved_chunks,retrieval_hit,answerability_correct,generated_answer
+What is concrete made of?,True,True,0.7938,"[2, 5]",True,True,"Concrete is made of cement, fine aggregates, coarse aggregates, and water.
+
+According to [Chunk 2], the components of concrete are:
+
+* Cement
+* Fine aggregates
+* Coarse aggregates
+* Water
+
+These components are mentioned as the basic materials that make up concrete."
+What is the water cement ratio?,True,True,0.8897,"[3, 5]",True,True,"The water cement ratio is the ratio of the weight of water to the weight of cement used in a concrete mix.
+
+According to [Chunk 3], the water cement ratio is defined as ""the ratio of the weight of water to the weight of cement used in a concrete mix.""
+
+This ratio is important because a lower water cement ratio generally increases concrete strength, provided adequate workability and compaction are maintained."
+How does a lower water cement ratio affect strength?,True,True,0.8738,"[3, 5]",True,True,"A lower water cement ratio generally increases concrete strength, provided adequate workability and compaction are maintained [Chunk 3]. This is because with a lower water cement ratio, there is less water available to interfere with the cement hydration process, allowing the cement to hydrate more efficiently and form a stronger bond with the aggregate."
+What is workability of concrete?,True,True,0.8578,"[4, 6]",True,True,"According to the retrieved document passages, workability of concrete refers to how easily fresh concrete can be mixed, transported, placed, and compacted without segregation.
+
+This concept is described in [Chunk 4] as: ""Workability describes how easily fresh concrete can be mixed, transported, placed, and compacted without segregation.""
+
+Additionally, the slump test, which is used to determine the consistency and workability of fresh concrete, is mentioned in [Chunk 6]."
+How is fresh concrete transported and placed?,True,True,0.7577,"[4, 2]",True,True,"According to [Chunk 4], workability describes how easily fresh concrete can be mixed, transported, placed, and compacted without segregation. This implies that fresh concrete can be both transported and placed.
+
+However, the passage does not provide specific details on how the transportation and placement of fresh concrete are done. It only mentions that it can be done without segregation, which suggests that the process should be done in a way that prevents segregation, but it does not specify the exact methods or procedures.
+
+Therefore, while we can infer that fresh concrete can be transported and placed, the available documents do not provide sufficient information to answer the question in detail."
+What is curing?,True,True,0.7944,"[5, 3]",True,True,"According to the retrieved document passages, curing is the process of maintaining adequate moisture and temperature in concrete to support cement hydration. This helps concrete develop strength and durability. [Chunk 5]"
+Why is curing important in concrete?,True,True,0.8546,"[5, 2]",True,True,"Curing is important in concrete because it helps concrete develop strength and durability [Chunk 5]. According to the passage, curing is the process of maintaining adequate moisture and temperature in concrete to support cement hydration. This process is crucial for the concrete to develop its full potential, which is essential for its strength and durability.
+
+In other words, curing is necessary to ensure that the cement hydration process occurs properly, which is a critical step in the concrete's development. Without proper curing, the concrete may not develop the necessary strength and durability, leading to potential failures or weaknesses in the structure.
+
+[Chunk 5] provides the necessary information to answer this question, highlighting the importance of curing in concrete development."
+What does cement hydration require according to the document?,True,True,0.7461,"[3, 5]",True,True,"According to the document, cement hydration requires adequate moisture and temperature to support the process. This is mentioned in [Chunk 5] as: ""Curing is the process of maintaining adequate moisture and temperature in concrete to support cement hydration.""
+
+Additionally, it is also mentioned that curing helps concrete develop strength and durability. However, the document does not explicitly state what cement hydration requires in terms of specific conditions or requirements."
+What is the purpose of the slump test?,True,True,0.7591,"[6, 3]",True,True,"The purpose of the slump test is to determine the consistency and workability of fresh concrete.
+
+According to [Chunk 6], the slump test is specifically used for this purpose. It is not mentioned in the retrieved document passages what specific aspects of consistency and workability the test is measuring, but it is clear that the test is used to evaluate these properties."
+What does the slump test measure?,True,True,0.778,"[6, 3]",True,True,"The slump test measures the consistency and workability of fresh concrete.
+
+According to [Chunk 6], the slump test is specifically used to determine the consistency and workability of fresh concrete.
+
+Note that the slump test does not directly measure the strength of the concrete, but rather its workability, which is related to the water-cement ratio (as mentioned in [Chunk 3])."
+What is the cost of cement per bag in India?,False,False,0.653,"[3, 6]",False,True,The available training documents do not provide sufficient information to answer this question.
+What is the compressive strength of this concrete?,False,False,0.683,"[3, 2]",False,True,The available training documents do not provide sufficient information to answer this question.
+What is the exact curing duration in days?,False,False,0.6905,"[5, 3]",False,True,The available training documents do not provide sufficient information to answer this question.
+What is the grade of cement used?,False,False,0.7198,"[3, 6]",False,True,The available training documents do not provide sufficient information to answer this question.
+Which brand of cement is recommended?,False,False,0.6651,"[3, 5]",False,True,The available training documents do not provide sufficient information to answer this question.
